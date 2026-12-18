@@ -1,0 +1,51 @@
+{
+  "name": "dsh-reply-voice",
+  "description": "Auto-speak typed assistant replies with local Citlali GPT-SoVITS on GPU",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml"
+  },
+  "files": [
+    "lib",
+    "licenses",
+    "skills",
+    "cpu/*.yaml",
+    "cpu/**/*.py",
+    "cpu/**/*.json",
+    "cpu/**/*.txt",
+    "cpu/**/*.pickle",
+    "cpu/**/*.rep",
+    "cpu/**/*.md5",
+    "cpu/GPT-SoVITS/LICENSE",
+    "cpu/GPT-SoVITS/GPT_SoVITS/text/G2PWModel/version",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE",
+    "THIRD_PARTY_NOTICES.md"
+  ],
+  "license": "MIT",
+  "engines": {
+    "dsh": ">=0.3.0-rc.3 <0.4.0"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "*"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-api-session-controller",
+        "@deepseek-ai/dsh-client-ui-session"
+      ]
+    }
+  }
+}

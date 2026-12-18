@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+*.bak*
+dist/
+*.ckpt
+*.pth
+*.onnx
+*.wav
+cpu/GPT-SoVITS/GPT_SoVITS/pretrained_models/**/*.bin

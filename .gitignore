@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.bak*
+dist/
+
+# Model and voice assets are distributed as Release attachments.
+*.ckpt
+*.pth
+*.onnx
+*.wav
+cpu/GPT-SoVITS/GPT_SoVITS/pretrained_models/**/*.bin
